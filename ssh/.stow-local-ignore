@@ -1,0 +1,5 @@
+\.stow-local-ignore
+id_.*
+.*\.pub
+known_hosts.*
+authorized_keys

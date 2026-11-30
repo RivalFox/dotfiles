@@ -1,0 +1,9 @@
+# Runtime / ephemeral — do not symlink into ~
+\.stow-local-ignore
+.*\.log
+.*\.sock
+session\.json
+session-snapshots
+\.plugins\.lock
+plugins/\.locks
+plugins/github-installations

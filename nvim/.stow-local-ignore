@@ -1,0 +1,2 @@
+# Keep nested git metadata out of the stow tree metadata; the working tree still stows.
+\.stow-local-ignore

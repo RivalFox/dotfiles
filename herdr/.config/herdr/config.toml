@@ -1,0 +1,77 @@
+onboarding = false
+
+[theme]
+name = "dracula"
+auto_switch = false
+
+[ui]
+# Tabs
+tab_bar_position = "bottom"
+tab_bar_right = [
+{ type = "zoom" },
+{ type = "hostname" },
+{ type = "datetime", format = "%H:%M" },
+{ type = "text", text = "prod" },
+{ type = "command", command = "~/.config/herdr/status.sh", interval_seconds = 5, timeout_seconds = 2 },
+]
+tab_bar_right_separator = "  "
+# Panes
+pane_gaps = false
+pane_outer_borders = false
+# Sidebar
+sidebar_start_collapsed = true
+sidebar_collapsed_mode = "hidden"
+
+[keys]
+prefix = "ctrl+space"
+split_horizontal = "prefix+minus"
+split_vertical = "prefix+|"
+# Direct pane focus — prefix+hjkl
+# Smart nav/resize is handled by herdr-splits below
+focus_pane_left = "prefix+h"
+focus_pane_down = "prefix+j"
+focus_pane_up = "prefix+k"
+focus_pane_right = "prefix+l"
+switch_tab = "alt+1..9"
+
+[[keys.command]]
+key = "ctrl+h"
+type = "plugin_action"
+command = "herdr-splits.nav-left"
+
+[[keys.command]]
+key = "ctrl+j"
+type = "plugin_action"
+command = "herdr-splits.nav-down"
+
+[[keys.command]]
+key = "ctrl+k"
+type = "plugin_action"
+command = "herdr-splits.nav-up"
+
+[[keys.command]]
+key = "ctrl+l"
+type = "plugin_action"
+command = "herdr-splits.nav-right"
+
+[[keys.command]]
+key = "alt+h"
+type = "plugin_action"
+command = "herdr-splits.resize-left"
+
+[[keys.command]]
+key = "alt+j"
+type = "plugin_action"
+command = "herdr-splits.resize-down"
+
+[[keys.command]]
+key = "alt+k"
+type = "plugin_action"
+command = "herdr-splits.resize-up"
+
+[[keys.command]]
+key = "alt+l"
+type = "plugin_action"
+command = "herdr-splits.resize-right"
+
+
